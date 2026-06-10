@@ -1,0 +1,40 @@
+export type EventRecord = {
+  eventTitle: string;
+  eventUrl: string;
+  eventDate: string;
+  eventStartTime: string;
+  eventEndTime: string;
+  eventTimezone: string;
+  locationText: string;
+  isOnline: number;
+  eventDescription: string;
+  hostNames: string;
+  speakerNames: string;
+  companyNames: string;
+  profileLinks: string;
+  companyLinks: string;
+  topicTags: string;
+  scrapedAt: string;
+  sourcePlatform: string;
+  recommendationStatus: string;
+  rawJson: string;
+};
+
+export type ScrapedEventDetails = {
+  eventTitle: string;
+  eventUrl: string;
+  eventDate?: string;
+  eventStartTime?: string;
+  eventEndTime?: string;
+  eventTimezone?: string;
+  locationText?: string;
+  isOnline: boolean;
+  eventDescription?: string;
+  hostNames: string[];
+  speakerNames: string[];
+  companyNames: string[];
+  profileLinks: string[];
+  companyLinks: string[];
+  topicTags: string[];
+  rawJson: Record<string, unknown>;
+};

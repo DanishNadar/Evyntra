@@ -1,0 +1,1 @@
+Prioritize online events that help me learn applied AI engineering, LLM applications, AI agents, ML systems, data pipelines, MLOps, robotics, computer vision, autonomous systems, evaluation, and production software practices. Prefer practical industry examples over broad hype.

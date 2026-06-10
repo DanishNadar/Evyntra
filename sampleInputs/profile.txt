@@ -1,0 +1,38 @@
+I am an aspiring AI Engineer focused on building practical AI systems that solve real problems.
+
+My current skills include Python, JavaScript, TypeScript, SQL, data workflows, automation, full-stack development, REST APIs, databases, and cloud-based application development. I am actively learning machine learning, LLM applications, AI agents, computer vision, model evaluation, AI infrastructure, and production AI systems.
+
+I am most interested in events that show how companies build, deploy, evaluate, and improve real AI tools. I want to learn how AI is used in business workflows, automation, analytics, software engineering, robotics, computer vision, data systems, and industry-specific applications.
+
+I want event recommendations that help me grow toward becoming a strong AI Engineer. Prioritize events that teach practical implementation, architecture, deployment, evaluation, responsible AI, data pipelines, AI agents, LLM applications, applied machine learning, and real-world case studies.
+
+I am less interested in events that are only high-level hype, generic AI motivation, sales pitches, or beginner-only introductions with little technical depth.
+
+When ranking events, look for opportunities that help me:
+- Understand how companies use AI to solve business problems
+- Learn how AI systems are designed and deployed
+- Improve my technical knowledge as an AI Engineer
+- Discover tools, frameworks, and workflows used in industry
+- Build better projects, portfolio pieces, and LinkedIn posts
+- Connect AI concepts to real-world impact
+- Become more employable for AI Engineer, ML Engineer, AI Software Engineer, or Full-Stack AI Engineer roles
+
+My ideal events include topics such as:
+- LLM applications
+- AI agents
+- Production AI systems
+- Machine learning engineering
+- AI software development
+- Computer vision
+- Robotics and autonomous systems
+- Data engineering and analytics
+- AI automation
+- Cloud AI platforms
+- Model deployment
+- Model evaluation
+- RAG systems
+- AI infrastructure
+- Industry case studies
+- Applied AI in energy, healthcare, finance, education, manufacturing, transportation, and software companies
+
+I want recommendations that balance learning value, career value, networking value, and LinkedIn content value. The best events should help me learn something meaningful, understand how AI is used professionally, and give me strong material to reflect on publicly as an aspiring AI Engineer.

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.venv/
+.env
+.linkedinBrowserProfile/
+models/
+data/events/*.sqlite
+data/events/*.md
+data/events/*.ics
+data/posts/*.sqlite
+data/posts/*.md
+data/images/*.png
+data/images/*.jpg
+data/images/*.jpeg
+data/images/*.txt
+__pycache__/
+*.pyc

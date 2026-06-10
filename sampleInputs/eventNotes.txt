@@ -1,0 +1,17 @@
+[Applied AI Systems Event] Notes
+
+Help me write a LinkedIn post using the following details and follow the requirements:
+Requirements:
+Opening: Start with a bold, attention-grabbing sentence.
+Body: Follow with a natural, human-sounding paragraph that expands on the topic.
+Mid-Post Highlight: Include another bold sentence somewhere in the middle.
+Closing: End with a strong, human-like conclusion that includes a thought-provoking question.
+Tone: The post should sound like it was written by a real person in my style.
+Length: Suitable for LinkedIn.
+
+[Actual notes go below]
+
+- The speaker explained that successful AI products depend on the workflow around the model, not only the model itself.
+- Evaluation, data quality, user feedback, and deployment constraints came up repeatedly.
+- A strong example showed how an AI assistant improved a support process only after the team redesigned handoffs between the model and human reviewers.
+- The most useful takeaway for me was that AI engineering requires both technical implementation and product judgment.

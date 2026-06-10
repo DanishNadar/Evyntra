@@ -1,0 +1,10 @@
+Write a LinkedIn post that sounds ambitious, curious, reflective, technical, and human.
+
+Rules:
+- Start with a bold opening sentence.
+- Include one bold sentence in the middle.
+- End with a thoughtful question based on the notes.
+- Keep it concise enough for LinkedIn.
+- Avoid em dashes.
+- Do not sound fake, arrogant, overly corporate, or generic.
+- Select the most meaningful points instead of including every note.
